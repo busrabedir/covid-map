@@ -27,7 +27,7 @@ Covid Map, dünya genelindeki COVID-19 verilerini harita üzerinden inceleyebile
 - **Tailwind CSS**
 - **Millify**
 - **Jest & React Testing Library**
-- **RapidAPI (Flight Radar API)**
+- **RapidAPI**
 
 ## Kurulum 💻
 1. Depoyu klonlayın
